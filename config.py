@@ -182,7 +182,7 @@ STARSHIY_SMENA = {
         {"name": "СЕРВИС (4-смена)", "username": None},
     ],
     "ЦПТ": [
-        {"name": "ЦПТ (1-смена)", "username": "Life_93Uzum"},
+        {"name": "ЦПТ (1-смена)", "username": "Far_ruhh"},
     ],
 }
 
